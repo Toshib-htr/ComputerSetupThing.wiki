@@ -2,7 +2,13 @@
 The configuration file is essential to the operation of this program, seeing as it doesn't have any idea on what to do without it.   
 Registry keys aren't useful for this program, seeing how the portable nature of it requires something to move from computer to computer.  
 # Syntax
-## Computer Renaming
+## Table of Contents  
+To be added  
+
+## Computer Renaming 
+### Table of Contents  
+To be added  
+
 ### change\_name
 Sets wheter or not the computer's name will be changed.  
 
@@ -10,6 +16,13 @@ Sets wheter or not the computer's name will be changed.
 Change the computer's name: ``change_name true``  
 Don't change the computer's name (default): ``change_name false``  
 <hr />
+
+### sys\_name  
+Sets the stem of the new system name, the full system name will be the stem with a number after it  
+
+####Usage
+Set the system name stem to Hello: `sys_name Hello`  
+<hr />  
 
 ### start\_num  
 Sets the starting number for the renaming process (only affects the output to a new CSV file)  
