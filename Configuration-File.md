@@ -38,4 +38,37 @@ Sets the starting number for the renaming process (only affects the output to a 
 Set the starting number for a new CSV to X (integer): ``start_num X``
 <hr /> 
 
-## Active Directory options 
+## Active Directory options  
+### Table of Contents  
+1. [join\_ADD](#join_add)
+	* [Usage](#usage-3)
+2. [AD\_name](#ad_name)
+	* [Usage](#usage-4)
+3. [AD\_uname](#start_num)
+	* [Usage](#usage-5)   
+
+### join\_ADD  
+Sets wheter or not the computer will join an Active Directory Domain  
+
+#### Usage  
+Join an Active Directory: ``join_ADD true``  
+Don't Join an Active Directory (default): ``join_ADD false``  
+<hr />
+
+### AD\_name  
+Sets the name of the Active Directory to connect to  
+
+#### Usage  
+Join AD toshib-htr.example: ``AD_name toshib-htr.example``  
+<hr />
+
+### AD\_uname  
+Sets the username for the connection of the machine to the Active Directory  
+
+#### Usage  
+Connect using user toshib-htr on the domain with shortname EX: ``AD_uname EX\toshib-htr``  
+<hr />  
+
+## Misc Options
+
+Some to come, ones in place are a bit buggy.
