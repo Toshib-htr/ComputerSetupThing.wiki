@@ -9,9 +9,11 @@ Sets wheter or not the computer's name will be changed.
 #### Usage  
 Change the computer's name: ``change_name true``  
 Don't change the computer's name (default): ``change_name false``  
+---
 
 ### start\_num  
 Sets the starting number for the renaming process (only affects the output to a new CSV file)  
 
 #### Usage  
 Set the starting number for a new CSV to X (integer): ``start_num X``
+---
