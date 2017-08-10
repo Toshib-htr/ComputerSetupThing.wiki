@@ -20,7 +20,7 @@ Don't change the computer's name (default): ``change_name false``
 ### sys\_name  
 Sets the stem of the new system name, the full system name will be the stem with a number after it  
 
-####Usage
+#### Usage 
 Set the system name stem to Hello: `sys_name Hello`  
 <hr />  
 
